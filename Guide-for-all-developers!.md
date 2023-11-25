@@ -69,7 +69,7 @@ firebase emulators:start --import ./data --export-on-exit ./data
 
 
 
- ###this is how it works:
+###this is how it works:
 *client manager device token stored in their respective stores
 *when client call manager, client calls the callrouting service to get one available manager
 **a client manager pair gets added to the callsession
