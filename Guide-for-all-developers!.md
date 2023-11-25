@@ -45,3 +45,24 @@ firebase emulators:start --import ./data --export-on-exit ./data
 | id            | (uid)                |
 | uid           | String(client id)    |
 | device_token  | String               |
+
+
+
+>managerstore
+
+
+| field         | type                 |
+|---------------|----------------------|
+| id            | (uid)                |
+| uid           | String(client id)    |
+| device_token  | String               |
+
+
+>callsession
+
+
+| field         | type                 |
+|---------------|----------------------|
+| id            | (manager devicetoken)|
+| client_token  | String               |
+
