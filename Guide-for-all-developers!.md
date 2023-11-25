@@ -12,12 +12,4 @@ npm run build
 firebase emulators:start --import ./data --export-on-exit ./data
 ```
 ## How the system works:
--database schema
-100. First list item
-     - First nested list item
-
-
-
-
-
-
+>database schema
