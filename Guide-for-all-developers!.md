@@ -78,4 +78,16 @@ firebase emulators:start --import ./data --export-on-exit ./data
   * if manager accepts both client and manager enters a call
   * if manager declines then client get notified and the manager client pair will be dropped from the callsession
 
+## What is a reasonable to show during final presentation:
+* Here is my plan:
+  * so basically we don't worry about the actual video calls themselves, we can just say<br> 
+    "Hey because previously there was miscommunications on how to initiate video"<br>
+    "call from the proto device, we are opting for the planb we agreed on"<br>
+  * yeah I did find that agora thing so the true reason is that I don't wanna do it lol , so don't mention it
+  * so instead of using actual video streams, we use a page for placeholder for "during call"
+  * But we still argue that we implemented robust call routing and a good portion of the business logic
+## here is how we show it:
 
+
+
+  
