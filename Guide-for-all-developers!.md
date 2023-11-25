@@ -14,11 +14,11 @@ firebase emulators:start --import ./data --export-on-exit ./data
 ## How the system works:
 >database schema
 Residents
-| field         | type          |
-| ------------- | ------------- | 
-| id  | database assigned id  |
-| name  | String  |
-|social | String  |
-|property_name | String |
-|unit_number | integer |
-|uid | String(user id) |
+| field         | type                 |
+|---------------|----------------------|
+| id            | database assigned id |
+| name          | String               |
+| social        | String               |
+| property_name | String               |
+| unit_number   | integer              |
+| uid           | String (user id)     |
