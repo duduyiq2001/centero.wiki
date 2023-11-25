@@ -13,7 +13,7 @@ firebase emulators:start --import ./data --export-on-exit ./data
 ```
 ## How the system works:
 >database schema
-Residents
+>Residents
 
 
 | field         | type                 |
