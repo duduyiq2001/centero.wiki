@@ -104,5 +104,7 @@ firebase emulators:start --import ./data --export-on-exit ./data
  * 3. we show them that when the manager is in call ,user is not able to call them(sorry, no manager available)
  * 4. we show them that a user of a different property will get routed to a manager of that property
 
+> [!IMPORTANT]
+> Please look at all the issues listed because we still need to resolve them for the presentation
 
   
