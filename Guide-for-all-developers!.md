@@ -12,7 +12,7 @@ npm run build
 firebase emulators:start --import ./data --export-on-exit ./data
 ```
 ## How the system works:
->database schema
+>database schema<br>
 >Residents
 
 
