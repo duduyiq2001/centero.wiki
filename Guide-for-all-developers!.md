@@ -25,7 +25,7 @@ firebase emulators:start --import ./data --export-on-exit ./data
 | unit_number   | integer              |
 | uid           | String (user id)     |
 
->Manaagers
+>Managers
 
 
 | field         | type                 |
@@ -35,3 +35,13 @@ firebase emulators:start --import ./data --export-on-exit ./data
 | email         | String               |
 | password      | String               |
 | uid           | String (user id)     |
+
+
+>clientstore
+
+
+| field         | type                 |
+|---------------|----------------------|
+| id            | (uid)                |
+| uid           | String(client id)    |
+| device_token  | String               |
