@@ -24,3 +24,14 @@ firebase emulators:start --import ./data --export-on-exit ./data
 | property_name | String               |
 | unit_number   | integer              |
 | uid           | String (user id)     |
+
+>Manaagers
+
+
+| field         | type                 |
+|---------------|----------------------|
+| id            | database assigned id |
+| name          | String               |
+| email         | String               |
+| password      | String               |
+| uid           | String (user id)     |
