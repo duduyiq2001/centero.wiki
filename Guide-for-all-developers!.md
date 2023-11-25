@@ -3,13 +3,18 @@
     set up firebase cli and emulator if not have done so: 
 [tutorial](https://firebase.google.com/docs/emulator-suite/install_and_configure) 
 (dont think you need to re init the firebase project)
+###How to run backend on emulator:
 ``` 
 bash
-``cd functions
-``npm install
-``npm run build
-``firebase emulators:start --import ./data --export-on-exit ./data
+cd functions
+npm install
+npm run build
+firebase emulators:start --import ./data --export-on-exit ./data
 ```
+## How the system works:
+-database schema
+
+
 
 
 
