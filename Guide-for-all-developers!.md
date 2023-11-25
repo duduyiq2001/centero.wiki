@@ -87,7 +87,16 @@ firebase emulators:start --import ./data --export-on-exit ./data
   * so instead of using actual video streams, we use a page for placeholder for "during call"
   * But we still argue that we implemented robust call routing and a good portion of the business logic
 ## here is how we show it:
-
+* basically the current system only supports one manager per property but don't mention it, he does not need to know
+* 1.
+  * we show them a normal user interaction:
+      * we have two people signing in resident and manager respectively(with wrong creditentials maybe to show this is legit authentication maybe)
+      * resident requests for a call and manager side will see a pop up notification something like<br>
+         "[clientname] is calling you <button> accept <button> reject"
+      * at the same time client will see that page saying "[managername] will be with you in just a moment"
+      * once manager clicks accept both side will see the "during call" placeholder screen
+      * and then if either party ends the call maybe show him that the callsession gets deleted at the back end
+ 
 
 
   
