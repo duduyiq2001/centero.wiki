@@ -65,6 +65,10 @@ firebase emulators:start --import ./data --export-on-exit ./data
 |---------------|----------------------|
 | id            | (manager devicetoken)|
 | client_token  | String               |
+
+
+
+
  ###this is how it works:
 *client manager device token stored in their respective stores
 *when client call manager, client calls the callrouting service to get one available manager
