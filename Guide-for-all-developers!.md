@@ -97,7 +97,7 @@ firebase emulators:start --import ./data --export-on-exit ./data
       * once manager clicks accept both side will see the "during call" placeholder screen
       * and then if either party ends the call maybe show him that the callsession gets deleted at the back end
  * 2.
-   * we show them when manager rejects(Here is what the bullshit comes in):
+   * we show them when manager rejects(Here is when the bullshit comes in):
      * when manager rejects ,manager stay at the home screen
      * user will see "rerouting to another available manager" for like 10 seconds, at the same time we tell them that backend is trying to find next available manager
      * and then user will see "sorry no manager available" and back to home page, we explain that this is because there's only one manager 
