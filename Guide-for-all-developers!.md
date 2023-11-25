@@ -13,14 +13,12 @@ firebase emulators:start --import ./data --export-on-exit ./data
 ```
 ## How the system works:
 >database schema
-| Header 1 | Header 2 | Header 3 |
-  |----------|----------|----------|
-  | Row 1 Col 1 | Row 1 Col 2 | Row 1 Col 3 |
-  | Row 2 Col 1 | Row 2 Col 2 | Row 2 Col 3 |
-  | Row 3 Col 1 | Row 3 Col 2 | Row 3 Col 3 |
-
-
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+Residents
+| field         | type          |
+| ------------- | ------------- | 
+| id  | database assigned id  |
+| name  | String  |
+|social | String  |
+|property_name | String |
+|unit_number | integer |
+|uid | String(user id) |
