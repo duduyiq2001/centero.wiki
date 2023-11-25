@@ -3,8 +3,8 @@
     set up firebase cli and emulator if not have done so: 
 [tutorial](https://firebase.google.com/docs/emulator-suite/install_and_configure) 
 (dont think you need to re init the firebase project)
-    npm install;
+    `cd functions;
+npm install;
     npm run build;
-
-    firebase emulators:start --import ./data --export-on-exit ./data
+    firebase emulators:start --import ./data --export-on-exit ./data;`
 
