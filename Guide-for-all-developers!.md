@@ -11,7 +11,7 @@ npm install
 npm run build
 firebase emulators:start --import ./data --export-on-exit ./data
 ```
-###How to run frontend on emulator:
+### How to run frontend on emulator:
 ```
 flutter pub get
 flutter run --dart-define=mode=dev
