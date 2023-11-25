@@ -69,13 +69,13 @@ firebase emulators:start --import ./data --export-on-exit ./data
 
 
 
-###this is how it works:
-*client manager device token stored in their respective stores
-*when client call manager, client calls the callrouting service to get one available manager
-**a client manager pair gets added to the callsession
-**FCM service will contact manager via device token 
-**manager will then get a notification from the FCM service
-**if manager accepts both client and manager enters a call
-**if manager declines then client get notified and the manager client pair will be dropped from the callsession
+### this is how it works:
+* client manager device token stored in their respective stores
+* when client call manager, client calls the callrouting service to get one available manager
+** a client manager pair gets added to the callsession
+** FCM service will contact manager via device token 
+** manager will then get a notification from the FCM service
+** if manager accepts both client and manager enters a call
+** if manager declines then client get notified and the manager client pair will be dropped from the callsession
 
 
