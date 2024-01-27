@@ -125,5 +125,6 @@ The code is modularized as follows:
 - The `/controllers/` directory defines controller functions for accessing and updating the Firebase Firestore database.
   
 ### future work that might need to be done (for future centero developers)
+
     * As the call volume increase, and you guys need to scale, you might want to consider implementing some message queuing mechanism at the backend, to put the client on hold instead to directly tell them manager is not available. (Maybe RabbitMQ?)     
     * if you want to look for third party video solution to integrate into the app: https://www.agora.io/en/
