@@ -85,44 +85,6 @@ flutter run --dart-define=mode=dev
 
 > Please look at all the issues listed because we still need to resolve them for the presentation
 
-
-The code is modularized using the model-view-controller design philosophy.
-
-## Frontend
-
-The Flutter code is contained in the /lib/ directory.
-
-The code is modularized as follows:
-
-- `main.dart` is the app entry point.
-- `themes.dart` defines the app's themes for consistent design.
-- The `/controllers/` directory defines controller functions for:
-  - Authentication
-  - Call management
-  - Data retrieval
-  - HTTP connections
-- The `/models/` directory defines the data models for:
-  - Login responses
-  - Manager Class
-  - Resident Class
-- The `/serializers/` directory defines the data serializers.
-- The `/utility/` directory defines some utility functions for token management.
-- The `/views/` directory defines the following views:
-  - Manager Login
-  - Manager Home
-  - Resident Login
-  - Resident Home
-  - Footer
-  - Notification
-
-## Backend
-
-The Firebase Cloud Functions code is contained in the /functions/src/ directory.
-
-The code is modularized as follows:
-
-- `index.ts` defines the Firebase Cloud Functions endpoints and functions.
-- The `/controllers/` directory defines controller functions for accessing and updating the Firebase Firestore database.
   
 ### future work that might need to be done (for future centero developers)
 - As the call volume increase, and you guys need to scale, you might want to consider implementing some message queuing mechanism at the backend, to put the client on hold instead to directly tell them manager is not available. (Maybe RabbitMQ?)     
